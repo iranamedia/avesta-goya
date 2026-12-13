@@ -17,6 +17,22 @@
       "data": "bakhsh-ha/yasna-28.json",
       "audio": "ava/yasna-28.m4a",
       "video": "https://github.com/iranamedia/avesta-goya/releases/download/yasna-28/Avesta-Gathas-Yasna28.mp4"
+    },
+    {
+      "id": "yasna-29",
+      "order": 2,
+      "title": "یسنا · هات ۲۹",
+      "group": "گاتاها",
+      "book": "یسنا",
+      "hat": 29,
+      "categories": [
+        "گاتاها",
+        "گفت‌وگو",
+        "گوشورون",
+        "برگزیدن زرتشت"
+      ],
+      "data": "bakhsh-ha/yasna-29.json",
+      "audio": "ava/yasna-29.m4a"
     }
   ]
 }
