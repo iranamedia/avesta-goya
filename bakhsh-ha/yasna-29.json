@@ -17,9 +17,10 @@
     "title_end": 0.9
   },
   "video": {
-    "url": null,
+    "url": "https://github.com/iranamedia/avesta-goya/releases/download/yasna-29/Avesta-Gathas-Yasna29.mp4",
     "duration": 308.6,
-    "note": "آوا در نما ۶ ثانیه دیرتر آغاز می‌شود"
+    "note": "آوا در نما ۶ ثانیه دیرتر آغاز می‌شود",
+    "page": "https://github.com/iranamedia/avesta-goya/releases/tag/yasna-29"
   },
   "music": "بم‌آوای پیوسته بر «ر»، هماهنگی‌های آرام در رنگ شور، زنگ در آغاز هر بند، کوس نرم در آغاز و پایان",
   "verses": [
