@@ -34,6 +34,22 @@
       "data": "bakhsh-ha/yasna-29.json",
       "audio": "ava/yasna-29.m4a",
       "video": "https://github.com/iranamedia/avesta-goya/releases/download/yasna-29/Avesta-Gathas-Yasna29.mp4"
+    },
+    {
+      "id": "yasna-30",
+      "order": 3,
+      "title": "یسنا · هات ۳۰",
+      "group": "گاتاها",
+      "book": "یسنا",
+      "hat": 30,
+      "categories": [
+        "گاتاها",
+        "دو گوهر",
+        "برگزیدن",
+        "رستاخیز"
+      ],
+      "data": "bakhsh-ha/yasna-30.json",
+      "audio": "ava/yasna-30.m4a"
     }
   ]
 }

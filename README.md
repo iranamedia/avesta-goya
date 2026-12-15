@@ -33,3 +33,4 @@
 |---|---|---|
 | ۱ | [یسنا · هات ۲۸](bakhsh-ha/yasna-28.json) · [نما](https://github.com/iranamedia/avesta-goya/releases/tag/yasna-28) | گاتاها · نیایش · ستایش امشاسپندان |
 | ۲ | [یسنا · هات ۲۹](bakhsh-ha/yasna-29.json) · [نما](https://github.com/iranamedia/avesta-goya/releases/tag/yasna-29) | گاتاها · گفت‌وگو · گوشورون · برگزیدن زرتشت |
+| ۳ | [یسنا · هات ۳۰](bakhsh-ha/yasna-30.json) | گاتاها · دو گوهر · برگزیدن · رستاخیز |
